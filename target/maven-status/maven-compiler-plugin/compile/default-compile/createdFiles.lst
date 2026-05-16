@@ -1,0 +1,7 @@
+com/titac/repository/TemoignageRepository.class
+com/titac/model/Temoignage.class
+com/titac/controller/PlatController.class
+com/titac/model/Plat.class
+com/titac/TitacApplication.class
+com/titac/controller/TemoignageController.class
+com/titac/repository/PlatRepository.class
